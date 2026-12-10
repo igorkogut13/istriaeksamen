@@ -1,0 +1,5 @@
+serverAddress=hildur.ucn.dk
+serverPort=1433
+dbName=DIT-SKOLE-DB-NAVN
+username=DIT-BRUGERNAVN
+password=DIT-PASSWORD
