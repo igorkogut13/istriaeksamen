@@ -1,0 +1,11 @@
+IF OBJECT_ID('WaitingListEntry', 'U') IS NOT NULL DROP TABLE WaitingListEntry;
+IF OBJECT_ID('ActivityBooking', 'U') IS NOT NULL DROP TABLE ActivityBooking;
+IF OBJECT_ID('Instructor', 'U') IS NOT NULL DROP TABLE Instructor;
+IF OBJECT_ID('Court', 'U') IS NOT NULL DROP TABLE Court;
+IF OBJECT_ID('Facility', 'U') IS NOT NULL DROP TABLE Facility;
+IF OBJECT_ID('ReservationNight', 'U') IS NOT NULL DROP TABLE ReservationNight;
+IF OBJECT_ID('Reservation', 'U') IS NOT NULL DROP TABLE Reservation;
+IF OBJECT_ID('Apartment', 'U') IS NOT NULL DROP TABLE Apartment;
+IF OBJECT_ID('SeasonPrice', 'U') IS NOT NULL DROP TABLE SeasonPrice;
+IF OBJECT_ID('ApartmentType', 'U') IS NOT NULL DROP TABLE ApartmentType;
+IF OBJECT_ID('Guest', 'U') IS NOT NULL DROP TABLE Guest;
