@@ -7,8 +7,10 @@ import java.sql.Connection;
 
 import org.junit.jupiter.api.Test;
 
+// Tester at programmet kan forbinde til databasen
 class DBConnectionTest {
 
+	// Forbindelsen findes og er åben
 	@Test
 	void testGetConnection_schoolDatabase_open() throws Exception {
 		Connection connection = DBConnection.getInstance().getConnection();
